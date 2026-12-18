@@ -4,14 +4,11 @@
 
 ### PACKAGES
 box::use(
-  ../utils/dates,
   ../utils/urls,
   
   arrow,
   dplyr,
-  lubridate,
   r/core[...],
-  stringr
   )
 
 ### GET STATIONS
@@ -120,7 +117,7 @@ get_data <- function(url) {
   Sys.sleep(1)
   
   #make sure url is reachable
-  check <- url$check_url(url)
+  check <- urls$check_url(url)
   
   if(check) {
     
@@ -132,34 +129,4 @@ get_data <- function(url) {
   
 }
 
-#ROW-LEVEL CALCS
-#'@export
-calc_row_level_cols <- function(obs_df, station_map = map_stations()) {
-  
-  #all-caps headers
-  col_heads <- colnames(df |> stringr$str_to_upper())
-  colnames(df) <- col_heads
-  
-  #calc cols and standardisation
-  df <- df |>
-    dplyr$transmute(
-      STATION,
-      DATE = lubridate$as_date(DATE),
-      YEAR,
-      MONTH,
-      DAY,
-      TEMPERATURE,
-      DEW_POINT_TEMPERATURE,
-      WET_BULD_TEMPERATURE,
-      RELATIVE_HUMIDITY,
-      WIND_DIRECTION,
-      WIND_SPEED,
-      PRECIPITATION,
-      GT_025MM = ifelse(PRECIPITATION >= 0.25, 1, 0),
-      GT_1MM = ifelse(PRECIPITATION >= 1, 1, 0),
-      GT_10MM = ifelse(PRECIPITATION >= 10, 1, 0)
-      )
-  
-  #flag overlapping stations and pick most recent
-  
-}
+

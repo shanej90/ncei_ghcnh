@@ -1,6 +1,6 @@
 # NCEI GHCNH analysis
 
-This is a portfolio project, built by extracting data from the [National ocean and Atmospheric Administration](https://www.noaa.gov/) (NOAA) [National Centers For Environmental Information](<https://www.ncei.noaa.gov/>) (NCEI) [Global Historical Climatology Network hourly]() (GHCNh) dataset. This provides climate data for stations around the world, enabling climate analysis.
+This is a portfolio project, built by extracting data from the [National ocean and Atmospheric Administration](https://www.noaa.gov/) (NOAA) [National Centers For Environmental Information](<https://www.ncei.noaa.gov/>) (NCEI) [Global Historical Climatology Network hourly](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) (GHCNh) dataset. This provides climate data for stations around the world, enabling climate analysis.
 
 A lot of folders for holding outputs etc are empty, to avoid loading spreadsheets etc up to Github. At the moment the outputs are a per-station spreadsheet for the last 30 (complete) years of data.
 
@@ -11,3 +11,9 @@ This builds upon an earlier project I worked on not long before (unbeknownst to 
 ## Plans
 
 - Power BI model (.pbip format will be made available), with accompanying report
+
+## Acknowledgements
+
+Although the data itself is not published to this repo, NOAA NCEI GHCNh data is used under a creative commons licence.
+
+I have queries LLMs on occasion when stuck with some things in this repo. Sue me.
