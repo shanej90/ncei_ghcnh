@@ -1,0 +1,13 @@
+# NCEI GHCNH analysis
+
+This is a portfolio project, built by extracting data from the [National ocean and Atmospheric Administration](https://www.noaa.gov/) (NOAA) [National Centers For Environmental Information](<https://www.ncei.noaa.gov/>) (NCEI) [Global Historical Climatology Network hourly]() (GHCNh) dataset. This provides climate data for stations around the world, enabling climate analysis.
+
+A lot of folders for holding outputs etc are empty, to avoid loading spreadsheets etc up to Github. At the moment the outputs are a per-station spreadsheet for the last 30 (complete) years of data.
+
+Data is processed via R.In particular in relies on the `box` package, which allows for for more modular programming, like you might expect in Python.
+
+This builds upon an earlier project I worked on not long before (unbeknownst to me) the predecessor ISD dataset was discontinued.
+
+## Plans
+
+- Power BI model (.pbip format will be made available), with accompanying report
