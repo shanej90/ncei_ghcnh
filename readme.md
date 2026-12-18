@@ -8,6 +8,10 @@ Data is processed via R.In particular in relies on the `box` package, which allo
 
 This builds upon an earlier project I worked on not long before (unbeknownst to me) the predecessor ISD dataset was discontinued.
 
+## Parameters
+
+The tool's parameters are handled by `config/parameters.yaml`. Here you can set years and stations to get data for. Years work on a relative basis, and if you want fixed years the code will need to be changed. Stations use GHCN codes. You do not need the exact code where the same (or a replacement station) have multiple IDs as the tool has methods for matching 'duplicates' (although possibly imperfect).
+
 ## Plans
 
 - Power BI model (.pbip format will be made available), with accompanying report
